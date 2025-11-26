@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nome": "João Silva",
+    "email": "joao@email.com",
+    "documento": "123.456.789-00",
+    "fidelidade": "Gold",
+    "ultimoLogin": "2025-11-24T22:15:00",
+    "conta": {
+      "saldo": 2500.75,
+      "cartoesSalvos": [
+        {
+          "numero": "**** **** **** 1234",
+          "bandeira": "Visa",
+          "validade": "12/27"
+        },
+        {
+          "numero": "**** **** **** 5678",
+          "bandeira": "MasterCard",
+          "validade": "05/26"
+        }
+      ],
+      "historicoPagamentos": [
+        {
+          "data": "2025-11-01",
+          "valor": 1200,
+          "metodo": "Cartão Visa",
+          "status": "Pago"
+        },
+        {
+          "data": "2025-11-15",
+          "valor": 401,
+          "metodo": "Pix",
+          "status": "Pago"
+        },
+        {
+          "data": "2025-11-20",
+          "valor": 300,
+          "metodo": "Cartão MasterCard",
+          "status": "Pendente"
+        }
+      ]
+    },
+    "financeiroResumo": {
+      "gastoTotal": 15000,
+      "gastoMes": 1200
+    },
+    "viagens": {
+      "concluidas": 5,
+      "pendentes": 2,
+      "canceladas": 1,
+      "detalhes": [
+        {
+          "origem": "São Paulo",
+          "destino": "Lisboa",
+          "data": "2025-11-10",
+          "companhia": "TAP",
+          "classe": "Executiva",
+          "status": "Concluída"
+        },
+        {
+          "origem": "Maceió",
+          "destino": "Rio de Janeiro",
+          "data": "2025-12-05",
+          "companhia": "LATAM",
+          "classe": "Econômica",
+          "status": "Pendente"
+        }
+      ]
+    },
+    "preferencias": {
+      "destinosFavoritos": ["Lisboa", "Miami", "Buenos Aires"],
+      "companhiasPreferidas": ["LATAM", "TAP"],
+      "classeVoo": "Executiva",
+      "servicosExtras": ["Bagagem adicional", "Refeição vegetariana"]
+    },
+    "status": {
+      "ultimaAtualizacao": "2025-11-25T18:30:00",
+      "alertas": ["Pagamento confirmado", "Voo atrasado"]
+    }
+  }
+]

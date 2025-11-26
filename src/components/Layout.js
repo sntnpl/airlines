@@ -39,6 +39,22 @@ function Layout() {
             </Card>
           </DivCards>
         </Info>
+        <Info>
+          <h1>Reservas</h1>
+          <DivCards>
+            <Card link="/dashboard/financeiro" title="Saldo" value="2">
+              <Badge status="success">Concluidas</Badge>
+            </Card>
+
+            <Card link="/dashboard/financeiro" title="Gasto Mensal" value="1">
+              <Badge status="warning">Pendentes</Badge>
+            </Card>
+
+            <Card link="/dashboard/financeiro" title="Gasto Total" value="R$ 401,00">
+              <Badge status="info">Financeiro</Badge>
+            </Card>
+          </DivCards>
+        </Info>
       </DivMae>
     </>
   );
