@@ -1,11 +1,15 @@
-import React from "react";
-import Layout from "../components/Layout";
-import Header from "../components/SideBar";
+import React, { useContext } from "react";
+import SideBar from "../elements/Header"; // manter nome consistente
+import { ClienteContext } from "../context/ClienteContext";
+import Profile from "../components/DashboardHome";
+
 function Dashboard() {
+  const { cliente, loading, erro } = useContext(ClienteContext);
+
   return (
     <>
-      <Header />
-      <Layout />
+      <SideBar />
+      <Profile cliente={cliente} loading={loading} erro={erro} />
     </>
   );
 }

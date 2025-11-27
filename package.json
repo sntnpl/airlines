@@ -13,10 +13,12 @@
   "license": "ISC",
   "description": "Dashboard de viagens aéreas",
   "dependencies": {
+    "@supabase/supabase-js": "^2.86.0",
     "cors": "^2.8.5",
     "express": "^5.1.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
+    "react-router-dom": "^7.9.6",
     "react-scripts": "5.0.1",
     "styled-components": "^6.1.19"
   },

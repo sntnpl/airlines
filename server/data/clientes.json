@@ -1,49 +1,149 @@
 [
   {
     "id": 1,
-    "nome": "João Silva",
-    "email": "joao@email.com",
-    "documento": "123.456.789-00",
-    "fidelidade": "Gold",
-    "ultimoLogin": "2025-11-24T22:15:00",
+    "nomeEmpresa": "Viage+",
+    "logoEmpresa": "/images/logos/logo1.jpg",
+    "perfil": {
+      "nome": "João Silva",
+      "email": "joao@email.com",
+      "telefone": {
+        "numeroE164": "+55 82 99999-0000",
+        "verificado": true,
+        "tipo": "mobile"
+      },
+      "documento": {
+        "tipo": "CPF",
+        "valor": "123.456.789-00",
+        "verificado": true
+      },
+      "fotoPerfil": "/images/usuarios/img1.jpg",
+      "fidelidade": {
+        "nivel": "Gold",
+        "pontos": 12850,
+        "expiraEm": "2026-12-31"
+      },
+      "endereco": {
+        "logradouro": "Av. Exemplo, 123",
+        "complemento": "Apto 502",
+        "bairro": "Centro",
+        "cidade": "Maceió",
+        "estado": "AL",
+        "pais": "BR",
+        "cep": "57000-000"
+      },
+      "preferencias": {
+        "idioma": "pt-BR",
+        "fusoHorario": "America/Maceio",
+        "moeda": {
+          "codigo": "BRL",
+          "simbolo": "R$",
+          "formato": "pt-BR"
+        },
+        "tema": "light",
+        "acessibilidade": {
+          "altoContraste": false,
+          "fonteMaior": false,
+          "reduzirAnimacoes": true
+        },
+        "notificacoes": {
+          "email": true,
+          "sms": false,
+          "push": true,
+          "categorias": {
+            "financeiro": true,
+            "viagens": true,
+            "promocoes": true,
+            "seguranca": true
+          }
+        }
+      },
+      "privacidade": {
+        "compartilharDadosParceiros": false,
+        "marketingEmail": true,
+        "marketingSms": false,
+        "usoDadosAnalise": true,
+        "consentimentos": [
+          { "tipo": "LGPD", "data": "2025-01-10T12:00:00Z", "versao": "1.2" },
+          { "tipo": "Cookies", "data": "2025-01-10T12:00:10Z", "versao": "3.1" }
+        ]
+      },
+      "ultimoLogin": "2025-11-24T22:15:00Z",
+      "criadoEm": "2023-06-12T09:00:00Z",
+      "atualizadoEm": "2025-11-25T18:30:00Z"
+    },
     "conta": {
-      "saldo": 2500.75,
-      "cartoesSalvos": [
+      "moeda": "BRL",
+      "saldo": "2500,75",
+      "formasPagamento": [
         {
-          "numero": "**** **** **** 1234",
+          "tipo": "cartao",
+          "apelido": "Visa Pessoal",
+          "numeroMascarado": "**** **** **** 1234",
           "bandeira": "Visa",
-          "validade": "12/27"
+          "validade": "12/27",
+          "principal": true
         },
         {
-          "numero": "**** **** **** 5678",
+          "tipo": "cartao",
+          "apelido": "MasterCorp",
+          "numeroMascarado": "**** **** **** 5678",
           "bandeira": "MasterCard",
-          "validade": "05/26"
+          "validade": "05/26",
+          "principal": false
+        },
+        {
+          "tipo": "pix",
+          "chave": "joao@email.com",
+          "principal": false
         }
       ],
       "historicoPagamentos": [
         {
-          "data": "2025-11-01",
-          "valor": 1200,
+          "id": "pay_001",
+          "data": "2025-11-01T10:15:00Z",
+          "valor": "1200,00",
+          "moeda": "BRL",
           "metodo": "Cartão Visa",
-          "status": "Pago"
+          "status": "Pago",
+          "descricao": "Reserva voo Maceió → Lisboa"
         },
         {
-          "data": "2025-11-15",
-          "valor": 401,
+          "id": "pay_002",
+          "data": "2025-11-15T08:45:00Z",
+          "valor": "401,00",
+          "moeda": "BRL",
           "metodo": "Pix",
-          "status": "Pago"
+          "status": "Pago",
+          "descricao": "Taxa de bagagem adicional"
         },
         {
-          "data": "2025-11-20",
-          "valor": 300,
+          "id": "pay_003",
+          "data": "2025-11-20T13:30:00Z",
+          "valor": "300,00",
+          "moeda": "BRL",
           "metodo": "Cartão MasterCard",
-          "status": "Pendente"
+          "status": "Pendente",
+          "descricao": "Reserva voo Maceió → Rio"
         }
-      ]
+      ],
+      "beneficios": {
+        "cashbackAcumulado": "180,50",
+        "cupons": [
+          {
+            "codigo": "AZUL20",
+            "descontoPercentual": 20,
+            "expiraEm": "2025-12-31"
+          }
+        ]
+      }
     },
     "financeiroResumo": {
-      "gastoTotal": 15000,
-      "gastoMes": 1200
+      "gastoTotal": "15000,00",
+      "gastoMes": "1200,00",
+      "limites": {
+        "alertaMensal": "2000,00",
+        "bloqueioMensal": "5000,00"
+      }
     },
     "viagens": {
       "concluidas": 5,
@@ -51,32 +151,206 @@
       "canceladas": 1,
       "detalhes": [
         {
+          "id": "trip_001",
           "origem": "São Paulo",
           "destino": "Lisboa",
           "data": "2025-11-10",
           "companhia": "TAP",
           "classe": "Executiva",
-          "status": "Concluída"
+          "status": "Concluída",
+          "checkinDigital": true,
+          "assento": "2A",
+          "bagagens": 2
         },
         {
+          "id": "trip_002",
           "origem": "Maceió",
           "destino": "Rio de Janeiro",
           "data": "2025-12-05",
           "companhia": "LATAM",
           "classe": "Econômica",
-          "status": "Pendente"
+          "status": "Pendente",
+          "checkinDigital": false,
+          "preferencias": { "assentoCorredor": true, "refeicao": "vegetariana" }
+        }
+      ],
+      "preferencias": {
+        "destinosFavoritos": ["Lisboa", "Miami", "Buenos Aires"],
+        "companhiasPreferidas": ["LATAM", "TAP", "Azul"],
+        "classeVoo": "Executiva",
+        "servicosExtras": [
+          "Bagagem adicional",
+          "Refeição vegetariana",
+          "Prioridade embarque"
+        ]
+      }
+    },
+    "status": {
+      "ultimaAtualizacao": "2025-11-25T18:30:00Z",
+      "alertas": [
+        "Pagamento confirmado",
+        "Voo atrasado",
+        "Novo dispositivo conectado"
+      ]
+    },
+    "dispositivos": [
+      {
+        "id": "dev_001",
+        "tipo": "Smartphone",
+        "sistema": "Android",
+        "modelo": "Samsung Galaxy S23",
+        "ultimoAcesso": "2025-11-25T18:30:00Z",
+        "localizacao": "Maceió, Brasil",
+        "status": "Ativo",
+        "notificacoes": true,
+        "confiavel": true
+      },
+      {
+        "id": "dev_002",
+        "tipo": "Notebook",
+        "sistema": "Windows",
+        "modelo": "Dell XPS 13",
+        "ultimoAcesso": "2025-11-20T09:15:00Z",
+        "localizacao": "São Paulo, Brasil",
+        "status": "Bloqueado",
+        "notificacoes": false,
+        "confiavel": false
+      }
+    ],
+    "seguranca": {
+      "autenticacao2FA": true,
+      "metodos2FA": ["app", "sms"],
+      "ultimosAcessos": [
+        {
+          "data": "2025-11-25T18:30:00Z",
+          "dispositivo": "Samsung Galaxy S23",
+          "ip": "203.0.113.10",
+          "localizacao": "Maceió, Brasil",
+          "resultado": "sucesso"
+        },
+        {
+          "data": "2025-11-20T09:15:00Z",
+          "dispositivo": "Dell XPS 13",
+          "ip": "203.0.113.11",
+          "localizacao": "São Paulo, Brasil",
+          "resultado": "sucesso"
+        }
+      ],
+      "sessoesAtivas": [
+        {
+          "id": "sess_001",
+          "dispositivo": "Samsung Galaxy S23",
+          "localizacao": "Maceió, Brasil",
+          "criadaEm": "2025-11-25T18:30:00Z",
+          "status": "Ativa"
+        },
+        {
+          "id": "sess_002",
+          "dispositivo": "Dell XPS 13",
+          "localizacao": "São Paulo, Brasil",
+          "criadaEm": "2025-11-20T09:15:00Z",
+          "status": "Ativa"
+        }
+      ],
+      "alertasSeguranca": [
+        {
+          "tipo": "login_suspeito",
+          "descricao": "Novo login detectado em dispositivo desconhecido",
+          "data": "2025-11-21T07:22:00Z",
+          "acaoRecomendada": "Revisar dispositivos"
         }
       ]
     },
-    "preferencias": {
-      "destinosFavoritos": ["Lisboa", "Miami", "Buenos Aires"],
-      "companhiasPreferidas": ["LATAM", "TAP"],
-      "classeVoo": "Executiva",
-      "servicosExtras": ["Bagagem adicional", "Refeição vegetariana"]
+    "comunicacaoSuporte": {
+      "mensagens": [
+        {
+          "id": "msg_001",
+          "data": "2025-11-22T14:00:00Z",
+          "tipo": "chatbot",
+          "conteudo": "Seu voo para Lisboa foi confirmado."
+        },
+        {
+          "id": "msg_002",
+          "data": "2025-11-23T09:30:00Z",
+          "tipo": "suporte",
+          "conteudo": "Ticket #1234 resolvido: reembolso processado."
+        }
+      ],
+      "tickets": [
+        {
+          "id": 1234,
+          "assunto": "Reembolso de voo cancelado",
+          "status": "Resolvido",
+          "prioridade": "Alta",
+          "dataAbertura": "2025-11-20T10:00:00Z",
+          "dataFechamento": "2025-11-23T16:30:00Z",
+          "canal": "email",
+          "statusNormalizado": "resolvido"
+        },
+        {
+          "id": 1235,
+          "assunto": "Problema com pagamento",
+          "status": "Em andamento",
+          "prioridade": "Média",
+          "dataAbertura": "2025-11-25T08:10:00Z",
+          "canal": "chat",
+          "statusNormalizado": "em andamento"
+        }
+      ],
+      "preferenciasContato": {
+        "canalPreferido": "email",
+        "horarioPreferido": "08:00-18:00",
+        "linguaPreferida": "pt-BR"
+      },
+      "notificacoes": [
+        "Promoção: 20% de desconto em voos internacionais",
+        "Seu check-in está disponível para o voo Rio de Janeiro"
+      ],
+      "resumo": {
+        "totais": {
+          "tickets": 2,
+          "mensagens": 2,
+          "notificacoes": 2
+        },
+        "contagemPorStatusTickets": {
+          "Resolvido": 1,
+          "Em andamento": 1
+        },
+        "contagemPorTipoMensagens": {
+          "chatbot": 1,
+          "suporte": 1
+        },
+        "ultimos3Tickets": [1235, 1234],
+        "ultimos3Mensagens": ["msg_002", "msg_001"],
+        "ultimos3Notificacoes": [
+          "Seu check-in está disponível para o voo Rio de Janeiro",
+          "Promoção: 20% de desconto em voos internacionais"
+        ],
+        "ordenacao": {
+          "tickets": "por dataAbertura desc",
+          "mensagens": "por data desc",
+          "notificacoes": "ordem original"
+        }
+      },
+      "enums": {
+        "canaisDisponiveis": ["email", "chat"],
+        "statusTickets": ["Resolvido", "Em andamento"]
+      }
     },
-    "status": {
-      "ultimaAtualizacao": "2025-11-25T18:30:00",
-      "alertas": ["Pagamento confirmado", "Voo atrasado"]
+    "auditoria": {
+      "atividadesRecentes": [
+        {
+          "data": "2025-11-25T18:32:00Z",
+          "tipo": "perfil_atualizado",
+          "descricao": "Atualizou preferências de notificações"
+        },
+        {
+          "data": "2025-11-23T12:00:00Z",
+          "tipo": "novo_dispositivo",
+          "descricao": "Conectou Dell XPS 13"
+        }
+      ],
+      "ultimaRevisaoPrivacidade": "2025-10-15T09:00:00Z"
     }
   }
 ]
